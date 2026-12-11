@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Yiğitcan 👋
 
-<!--
-**Y1docX/Y1docX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at **İnönü University** (Malatya, Türkiye).
+I'm interested in **defense technologies**, **image processing**, and building solid **backend and mobile** systems. Always learning, always shipping something small.
 
-Here are some ideas to get you started:
+## What I'm up to
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Building: GitHub portfolio + an image processing demo with OpenCV
+- 🌱 Learning: Java backend (Spring Boot), React Native, Git & GitHub
+- 🤝 Open to: hackathons, internships, open-source contributions, and people to learn with
+
+## Focus areas
+
+- 🛰️ **Defense & image processing:** computer vision, detection and tracking algorithms, signal and image analysis
+- ☕ **Backend:** Java, REST APIs, clean architecture
+- 📱 **Mobile:** React Native
+
+## Tools I use
+
+**Languages:** Java · Python · JavaScript
+**Backend:** e.g. Spring Boot, PostgreSQL
+**Mobile:** React Native
+**Vision:** e.g. OpenCV, NumPy
+**Tools:** Git · GitHub · VS Code · 
+**AI:** I use LLMs daily for learning, debugging and prototyping
+
+## Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [hackathonapp](https://github.com/Y1docX/hackathonapp) | Python-based disaster support app that helps people and rescue teams plan routes during disasters. | Python |
+
+## Contact
+
+- 📫 yigitcankartal44@gmail.com
+- 💼 https://www.linkedin.com/in/yiğitcankartal/
+
+<sub>Always learning. Currently on commit #[n] of my journey.</sub>
